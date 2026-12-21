@@ -310,6 +310,3 @@ content:
         type: image
         options:
           media: images
-      - name: portfolio_url
-        label: Full teaching portfolio URL
-        type: string
