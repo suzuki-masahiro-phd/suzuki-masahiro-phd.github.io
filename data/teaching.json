@@ -1,0 +1,83 @@
+{
+  "title": "Teaching",
+  "intro": "My enthusiasm for teaching environmental science is closely tied to my passion for contributing to sustainable transitions. Drawing on my experience across academia, public policy and the private sector, I aim to help students develop thinking skills that are valuable in addressing sustainability challenges.",
+  "teaching": [
+    {
+      "period": "2024–present",
+      "title": "Energy Transitions (SEE162)",
+      "institution": "Chalmers University of Technology",
+      "description": "Contributed to course design, delivered lectures, and assessed student presentations and examinations.",
+      "url": "https://www.chalmers.se/en/education/your-studies/find-course-and-programme-syllabi/course-syllabus/SEE162/"
+    },
+    {
+      "period": "2024",
+      "title": "Air Negotiations Simulation Game (AirSim)",
+      "institution": "Chalmers University of Technology",
+      "description": "Facilitated a simulated international negotiation on transboundary air pollution and guided participating students.",
+      "url": ""
+    }
+  ],
+  "supervision": [
+    {
+      "period": "2027 (ongoing)",
+      "title": "Analysis of public spending on low-carbon technologies",
+      "institution": "Chalmers University of Technology",
+      "description": "Bachelor’s thesis supervision.",
+      "url": ""
+    },
+    {
+      "period": "2025",
+      "title": "Climate Change & Renewable Energy Targets",
+      "institution": "Chalmers University of Technology",
+      "description": "Bachelor’s thesis; five-student group project.",
+      "url": ""
+    },
+    {
+      "period": "2024–2025",
+      "title": "PhD student mentoring sessions",
+      "institution": "Central European University",
+      "description": "Invited in two consecutive years to share experiences and practical guidance on interdisciplinary research, research questions, thesis writing, publication and doctoral study.",
+      "url": ""
+    }
+  ],
+  "qualifications": [
+    {
+      "period": "June 2023",
+      "title": "Certificate of Teaching in Higher Education",
+      "institution": "Central European University, Vienna",
+      "description": "",
+      "url": ""
+    }
+  ],
+  "philosophy": "Given that students will likely pursue diverse careers after university, I aim to help them enhance three transferable abilities using discussion as a primary mode of teaching.",
+  "principles": [
+    {
+      "title": "Critical thinking",
+      "description": "I encourage students to engage with existing knowledge rather than simply absorb it. For example, contrasting scholarly arguments about the growth of renewables and the feasibility of meeting climate targets can help students identify underlying assumptions and critically reflect on their own understanding."
+    },
+    {
+      "title": "Holistic thinking",
+      "description": "While detailed analyses of specific phenomena are important, I believe it is equally important to consider their relevance to broader societal and environmental challenges. In energy transitions research, this means relating differences in national policies and their outcomes to the magnitude of global sustainability challenges."
+    },
+    {
+      "title": "Resonant thinking",
+      "description": "Environmental studies draw on diverse academic disciplines and perspectives. I encourage students to consider the strengths and limitations of different perspectives, drawing on their own experiences and those of their classmates, and to explore how these perspectives can complement one another."
+    }
+  ],
+  "inclusion": "Having pursued my higher education in several countries as an international student, I understand both the challenges and opportunities of learning in culturally diverse environments. I strive to create a classroom where students feel comfortable sharing their perspectives, questioning existing knowledge and learning from one another. I also aim to help students develop a sense of community that extends beyond the classroom.",
+  "examples": [
+    {
+      "title": "Renewables and climate change mitigation",
+      "description": "Examining scholarly debates on the growth of renewable technologies and the pace required to meet climate targets."
+    },
+    {
+      "title": "State policies and energy transitions",
+      "description": "Exploring why countries pursue different policies in response to shared energy challenges and whether these differences matter for eventual outcomes."
+    },
+    {
+      "title": "Philosophies of science in environmental studies",
+      "description": "Exploring how different philosophical assumptions shape our understanding of sustainability challenges."
+    }
+  ],
+  "portfolio_url": "https://masahirosuzuki7.wixsite.com/teaching-portfolio"
+}
