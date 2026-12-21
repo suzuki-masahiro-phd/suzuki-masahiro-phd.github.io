@@ -150,10 +150,34 @@ content:
         label: Page title
         type: string
       - name: intro
-        label: Introduction
+        label: Teaching philosophy — motivation
+        type: text
+      - name: philosophy
+        label: Teaching philosophy — introduction
+        type: text
+      - name: principles
+        label: Teaching principles
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{title}'
+        fields:
+          - name: title
+            label: Title
+            type: string
+            required: true
+          - name: description
+            label: Description
+            type: text
+      - name: philosophy_conclusion
+        label: Teaching philosophy — conclusion
+        type: text
+      - name: inclusion
+        label: Diversity statement
         type: text
       - name: teaching
-        label: Teaching experience
+        label: Experience — teaching
         type: object
         list:
           collapsible:
@@ -177,7 +201,7 @@ content:
             label: Optional link
             type: string
       - name: supervision
-        label: Supervision and mentoring
+        label: Experience — supervision and mentoring
         type: object
         list:
           collapsible:
@@ -224,42 +248,18 @@ content:
           - name: url
             label: Optional link
             type: string
-      - name: philosophy
-        label: Teaching philosophy introduction
-        type: text
-      - name: principles
-        label: Teaching principles
-        type: object
-        list:
-          collapsible:
-            collapsed: true
-            summary: '{title}'
-        fields:
-          - name: title
-            label: Title
-            type: string
-            required: true
-          - name: description
-            label: Description
-            type: text
-      - name: inclusion
-        label: Inclusive teaching
-        type: text
-      - name: examples
-        label: Class session examples
-        type: object
-        list:
-          collapsible:
-            collapsed: true
-            summary: '{title}'
-        fields:
-          - name: title
-            label: Title
-            type: string
-            required: true
-          - name: description
-            label: Description
-            type: text
+      - name: certificate_image
+        label: Certificate preview
+        type: image
+        options:
+          media: images
+      - name: certificate_pdf
+        label: Certificate (PDF)
+        type: file
+        options:
+          media: documents
+          extensions:
+            - pdf
       - name: portfolio_url
         label: Full teaching portfolio URL
         type: string
