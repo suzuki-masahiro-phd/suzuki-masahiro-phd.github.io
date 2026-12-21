@@ -65,34 +65,35 @@ details[open]>summary{margin-bottom:14px}
 .section-links a{text-decoration:underline;text-underline-offset:4px;font-weight:500}
 .record-subheading{margin:0 0 16px!important;font-size:1.07rem}
 .experience-group+.experience-group{margin-top:35px;padding-top:28px;border-top:1px solid var(--line)}
-.certificate-preview{display:block;margin:20px 0 8px;max-width:min(100%,590px);border:1px solid var(--line);border-radius:4px;overflow:hidden;background:white}
-.certificate-preview img{display:block;width:100%;height:auto}
-.certificate-preview:hover{outline:2px solid var(--link);outline-offset:2px}
-.certificate-links{font-size:.95rem;margin:12px 0 0}
+.certificate-preview{display:block;width:min(100%,330px);height:auto;margin:12px 0 0;border:1px solid var(--line);border-radius:4px;background:white;align-self:flex-start}
 .teaching-portfolio-footer{border-top:1px solid var(--line);padding:25px 0 38px;font-size:.95rem}
+.teaching-hero{padding:26px 0;max-width:none}
+.section-links{margin:0;gap:10px 22px}
+.record-main{min-width:0}
+@media(max-width:760px){.teaching-hero{padding:22px 0}.section-links{gap:9px 16px}.certificate-preview{width:min(100%,330px)}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><nav aria-label="Primary"><div class="nav"><a class="home-logo" href="/" aria-label="Home"><img src="/media/images/site-logo.png" alt="" aria-hidden="true"></a><a href="/#publications" id="nav-publications">Publications</a><a href="/#employment" id="nav-employment">Employment</a><a href="/#education" id="nav-education">Education</a><a href="/#awards" id="nav-awards">Awards</a><a href="/teaching.html" id="nav-teaching" aria-current="page">Teaching</a><a href="/#contact" id="nav-contact">Contact</a></div></nav></div></header>
+<header><div class="wrap"><nav aria-label="Primary"><div class="nav"><a class="home-logo" href="/" aria-label="Home"><img src="/media/images/site-logo.png" alt="" aria-hidden="true"></a><a href="/#publications" id="nav-publications">Publications</a><a href="/#employment" id="nav-employment">Employment</a><a href="/#education" id="nav-education">Education</a><a href="/#awards" id="nav-awards">Awards</a><a href="/teaching.html" id="nav-teaching" aria-current="page">Teaching</a><a href="/#contact" id="nav-contact">Contact</a></div><div class="nav-controls"><div class="lang-switch" role="group" aria-label="Language selection"><button class="lang-btn active" type="button" data-lang="en" aria-pressed="true">EN</button><button class="lang-btn" type="button" data-lang="ja" aria-pressed="false">日本語</button></div></div></nav></div></header>
 <main class="wrap">
 <div class="teaching-hero">
-<h1 id="title">Teaching</h1>
+<h1 id="title" class="sr-only">Teaching</h1>
 <div class="section-links" role="navigation" aria-label="Teaching sections">
-<a href="#philosophy">Teaching philosophy</a>
-<a href="#diversity">Diversity statement</a>
-<a href="#experience">Experience</a>
-<a href="#qualifications">Qualifications</a>
+<a href="#philosophy" id="jump-philosophy">Teaching philosophy</a>
+<a href="#diversity" id="jump-diversity">Diversity statement</a>
+<a href="#experience" id="jump-experience">Experience</a>
+<a href="#qualifications" id="jump-qualifications">Qualifications</a>
 </div>
 </div>
 <p id="teaching-status" role="status">Loading teaching portfolio…</p>
 <div id="teaching-content" hidden>
-<section id="philosophy"><div class="grid"><h2>Teaching philosophy</h2><div class="prose" id="philosophy-copy"></div></div></section>
-<section id="diversity"><div class="grid"><h2>Diversity statement</h2><div class="prose" id="inclusion-copy"></div></div></section>
-<section id="experience"><div class="grid"><h2>Experience</h2><div class="prose">
-<div class="experience-group"><h3 class="record-subheading">Teaching</h3><div id="teaching-list"></div></div>
-<div class="experience-group"><h3 class="record-subheading">Supervision and mentoring</h3><div id="supervision-list"></div></div>
+<section id="philosophy"><div class="grid"><h2 id="heading-philosophy">Teaching philosophy</h2><div class="prose" id="philosophy-copy"></div></div></section>
+<section id="diversity"><div class="grid"><h2 id="heading-diversity">Diversity statement</h2><div class="prose" id="inclusion-copy"></div></div></section>
+<section id="experience"><div class="grid"><h2 id="heading-experience">Experience</h2><div class="prose">
+<div class="experience-group"><h3 class="record-subheading" id="subheading-teaching">Teaching</h3><div id="teaching-list"></div></div>
+<div class="experience-group"><h3 class="record-subheading" id="subheading-supervision">Supervision and mentoring</h3><div id="supervision-list"></div></div>
 </div></div></section>
-<section id="qualifications"><div class="grid"><h2>Qualifications</h2><div class="prose"><div id="qualifications-list"></div><div id="certificate"></div></div></div></section>
+<section id="qualifications"><div class="grid"><h2 id="heading-qualifications">Qualifications</h2><div class="prose"><div id="qualifications-list"></div></div></div></section>
 <div class="teaching-portfolio-footer" id="portfolio-link" hidden></div>
 </div>
 </main>
@@ -102,23 +103,46 @@ const $=id=>document.getElementById(id);
 const make=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e};
 const httpLink=s=>{try{const u=new URL(s);return ['http:','https:'].includes(u.protocol)?u.href:''}catch{return ''}};
 const assetLink=s=>{try{const u=new URL(s,location.origin);return ['http:','https:'].includes(u.protocol)&&s?u.href:''}catch{return ''}};
+const translations={
+ en:{nav:{publications:'Publications',employment:'Employment',education:'Education',awards:'Awards',teaching:'Teaching',contact:'Contact'},headings:{philosophy:'Teaching philosophy',diversity:'Diversity statement',experience:'Experience',qualifications:'Qualifications'},teaching:'Teaching',supervision:'Supervision and mentoring',page:'Teaching',home:'Home',primary:'Primary',sections:'Teaching sections',language:'Language selection',portfolio:'View my full teaching portfolio →',loading:'Loading teaching portfolio…',error:'Teaching content could not be loaded. Please refresh the page.',certificate:'Certificate of Teaching in Higher Education awarded to Masahiro Suzuki by Central European University, June 2023'},
+ ja:{nav:{publications:'研究業績',employment:'職歴',education:'学歴',awards:'受賞歴',teaching:'教育',contact:'連絡先'},headings:{philosophy:'教育理念',diversity:'ダイバーシティに関する考え方',experience:'教育・指導経験',qualifications:'教育資格'},teaching:'授業',supervision:'研究指導・メンタリング',page:'教育',home:'ホーム',primary:'メインナビゲーション',sections:'教育ページ内のナビゲーション',language:'言語選択',portfolio:'教育ポートフォリオの詳細を見る →',loading:'教育ポートフォリオを読み込み中…',error:'教育に関するコンテンツを読み込めませんでした。ページを再読み込みしてください。',certificate:'中央ヨーロッパ大学からMasahiro Suzukiに授与された高等教育における教授法修了証（2023年6月）'}
+};
+let currentLang='en', data=null, loadFailed=false;
+try{const saved=localStorage.getItem('lang');if(saved==='en'||saved==='ja'){currentLang=saved}else{const langs=(navigator.languages||[navigator.language||'']).map(x=>String(x).toLowerCase());const timeZone=Intl.DateTimeFormat().resolvedOptions().timeZone;if(langs.some(x=>x==='ja'||x.startsWith('ja-'))||timeZone==='Asia/Tokyo')currentLang='ja'}}catch(e){const lang=String(navigator.language||'').toLowerCase();if(lang==='ja'||lang.startsWith('ja-'))currentLang='ja'}
+const localized=(record,key)=>currentLang==='ja'?(record[key+'_ja']||record[key]||''):(record[key]||'');
 function paragraphs(parent,text){String(text||'').split(/\n\s*\n/).filter(s=>s.trim()).forEach(s=>parent.append(make('p',s)))}
-function records(parent,rows){for(const r of rows||[]){const row=make('div',null,'record');row.append(make('div',r.period,'period'));const copy=make('div',null,'record-main');const title=make('div',null,'record-title');if(httpLink(r.url)){const a=make('a',r.title);a.href=httpLink(r.url);a.target='_blank';a.rel='noopener noreferrer';title.append(a)}else title.textContent=r.title;copy.append(title);if(r.institution)copy.append(make('div',r.institution,'record-meta'));if(r.description)copy.append(make('div',r.description,'record-description'));row.append(copy);parent.append(row);}}
-function descriptions(parent,rows){for(const r of rows||[]){const box=make('div',null,'principle');box.append(make('h3',r.title));paragraphs(box,r.description);parent.append(box);}}
-function certificate(d){const destination=$('certificate'),preview=assetLink(d.certificate_image),pdf=assetLink(d.certificate_pdf);
-if(preview){
- const img=make('img');img.src=preview;img.alt='Certificate of Teaching in Higher Education awarded to Masahiro Suzuki by Central European University, June 2023';img.loading='lazy';img.width=1600;img.height=1132;
- const wrap=make(pdf?'a':'div',null,'certificate-preview');if(pdf){wrap.href=pdf;wrap.target='_blank';wrap.rel='noopener noreferrer';wrap.setAttribute('aria-label','Open full teaching certificate PDF')};wrap.append(img);destination.append(wrap);
+function records(parent,rows){const targets=[];for(const r of rows||[]){const row=make('div',null,'record');row.append(make('div',localized(r,'period'),'period'));const copy=make('div',null,'record-main');const title=make('div',null,'record-title');const link=httpLink(r.url);if(link){const a=make('a',localized(r,'title'));a.href=link;a.target='_blank';a.rel='noopener noreferrer';title.append(a)}else title.textContent=localized(r,'title');copy.append(title);if(localized(r,'institution'))copy.append(make('div',localized(r,'institution'),'record-meta'));if(localized(r,'description'))copy.append(make('div',localized(r,'description'),'record-description'));row.append(copy);parent.append(row);targets.push(copy)}return targets}
+function descriptions(parent,rows){for(const r of rows||[]){const box=make('div',null,'principle');box.append(make('h3',localized(r,'title')));paragraphs(box,localized(r,'description'));parent.append(box)}}
+function certificate(d,destination){const preview=assetLink(d.certificate_image);if(!preview||!destination)return;const img=make('img',null,'certificate-preview');img.src=preview;img.alt=translations[currentLang].certificate;img.loading='lazy';img.width=1600;img.height=1132;destination.append(img)}
+function renderContent(d){
+ const t=translations[currentLang];
+ for(const id of ['philosophy-copy','inclusion-copy','teaching-list','supervision-list','qualifications-list','portfolio-link'])$(id).replaceChildren();
+ $('title').textContent=localized(d,'title')||t.page;
+ paragraphs($('philosophy-copy'),localized(d,'intro'));paragraphs($('philosophy-copy'),localized(d,'philosophy'));descriptions($('philosophy-copy'),d.principles);paragraphs($('philosophy-copy'),localized(d,'philosophy_conclusion'));
+ paragraphs($('inclusion-copy'),localized(d,'inclusion'));
+ records($('teaching-list'),d.teaching);records($('supervision-list'),d.supervision);
+ const qualificationTargets=records($('qualifications-list'),d.qualifications);
+ const certificateIndex=(d.qualifications||[]).findIndex(r=>r.title==='Certificate of Teaching in Higher Education');
+ certificate(d,qualificationTargets[certificateIndex<0?0:certificateIndex]);
+ const portfolio=httpLink(d.portfolio_url);$('portfolio-link').hidden=!portfolio;
+ if(portfolio){const link=make('a',t.portfolio);link.href=portfolio;link.target='_blank';link.rel='noopener noreferrer';$('portfolio-link').append(link)}
+ $('teaching-status').hidden=true;$('teaching-content').hidden=false;
 }
-if(pdf){const a=make('a','View certificate (PDF) →');a.href=pdf;a.target='_blank';a.rel='noopener noreferrer';const p=make('p',null,'certificate-links');p.append(a);destination.append(p)}}
-async function render(){const res=await fetch('/data/teaching.json');if(!res.ok)throw Error('Teaching content: '+res.status);const d=await res.json();
-$('title').textContent=d.title||'Teaching';
-paragraphs($('philosophy-copy'),d.intro);paragraphs($('philosophy-copy'),d.philosophy);descriptions($('philosophy-copy'),d.principles);paragraphs($('philosophy-copy'),d.philosophy_conclusion);
-paragraphs($('inclusion-copy'),d.inclusion);
-records($('teaching-list'),d.teaching);records($('supervision-list'),d.supervision);records($('qualifications-list'),d.qualifications);certificate(d);
-if(httpLink(d.portfolio_url)){const link=make('a','View my full teaching portfolio →');link.href=httpLink(d.portfolio_url);link.target='_blank';link.rel='noopener noreferrer';$('portfolio-link').append(link);$('portfolio-link').hidden=false}
-$('teaching-status').hidden=true;$('teaching-content').hidden=false;
-if(['#philosophy','#diversity','#experience','#qualifications'].includes(location.hash)){document.querySelector(location.hash)?.scrollIntoView()}
+function applyTranslations(lang){
+ currentLang=lang;try{localStorage.setItem('lang',lang)}catch(e){}
+ const t=translations[lang];document.documentElement.lang=lang;document.title=t.page+' | Masahiro Suzuki';
+ for(const [key,label] of Object.entries(t.nav))$('nav-'+key).textContent=label;
+ for(const [key,label] of Object.entries(t.headings)){$('jump-'+key).textContent=label;$('heading-'+key).textContent=label}
+ $('subheading-teaching').textContent=t.teaching;$('subheading-supervision').textContent=t.supervision;
+ $('title').textContent=t.page;$('teaching-status').textContent=loadFailed?t.error:t.loading;
+ document.querySelector('.home-logo').setAttribute('aria-label',t.home);document.querySelector('header nav').setAttribute('aria-label',t.primary);document.querySelector('.section-links').setAttribute('aria-label',t.sections);document.querySelector('.lang-switch').setAttribute('aria-label',t.language);
+ document.querySelectorAll('.lang-btn').forEach(btn=>{const active=btn.dataset.lang===lang;btn.classList.toggle('active',active);btn.setAttribute('aria-pressed',String(active))});
+ if(data)renderContent(data);
 }
-render().catch(e=>{console.error(e);$('teaching-status').textContent='Teaching content could not be loaded. Please refresh the page.'});
+document.querySelectorAll('.lang-btn').forEach(btn=>btn.addEventListener('click',()=>applyTranslations(btn.dataset.lang)));
+applyTranslations(currentLang);
+async function render(){const res=await fetch('/data/teaching.json');if(!res.ok)throw Error('Teaching content: '+res.status);data=await res.json();renderContent(data);
+ if(['#philosophy','#diversity','#experience','#qualifications'].includes(location.hash)){document.querySelector(location.hash)?.scrollIntoView()}
+}
+render().catch(e=>{console.error(e);loadFailed=true;$('teaching-status').textContent=translations[currentLang].error});
 </script></body></html>

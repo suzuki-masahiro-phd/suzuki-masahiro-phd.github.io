@@ -149,11 +149,20 @@ content:
       - name: title
         label: Page title
         type: string
+      - name: title_ja
+        label: Page title (Japanese)
+        type: string
       - name: intro
         label: Teaching philosophy — motivation
         type: text
+      - name: intro_ja
+        label: Teaching philosophy — motivation (Japanese)
+        type: text
       - name: philosophy
         label: Teaching philosophy — introduction
+        type: text
+      - name: philosophy_ja
+        label: Teaching philosophy — introduction (Japanese)
         type: text
       - name: principles
         label: Teaching principles
@@ -167,14 +176,26 @@ content:
             label: Title
             type: string
             required: true
+          - name: title_ja
+            label: Title (Japanese)
+            type: string
           - name: description
             label: Description
+            type: text
+          - name: description_ja
+            label: Description (Japanese)
             type: text
       - name: philosophy_conclusion
         label: Teaching philosophy — conclusion
         type: text
+      - name: philosophy_conclusion_ja
+        label: Teaching philosophy — conclusion (Japanese)
+        type: text
       - name: inclusion
         label: Diversity statement
+        type: text
+      - name: inclusion_ja
+        label: Diversity statement (Japanese)
         type: text
       - name: teaching
         label: Experience — teaching
@@ -187,15 +208,27 @@ content:
           - name: period
             label: Year / period
             type: string
+          - name: period_ja
+            label: Year / period (Japanese)
+            type: string
           - name: title
             label: Title
             type: string
             required: true
+          - name: title_ja
+            label: Title (Japanese)
+            type: string
           - name: institution
             label: Institution
             type: string
+          - name: institution_ja
+            label: Institution (Japanese)
+            type: string
           - name: description
             label: Description
+            type: text
+          - name: description_ja
+            label: Description (Japanese)
             type: text
           - name: url
             label: Optional link
@@ -211,15 +244,27 @@ content:
           - name: period
             label: Year / period
             type: string
+          - name: period_ja
+            label: Year / period (Japanese)
+            type: string
           - name: title
             label: Title
             type: string
             required: true
+          - name: title_ja
+            label: Title (Japanese)
+            type: string
           - name: institution
             label: Institution
             type: string
+          - name: institution_ja
+            label: Institution (Japanese)
+            type: string
           - name: description
             label: Description
+            type: text
+          - name: description_ja
+            label: Description (Japanese)
             type: text
           - name: url
             label: Optional link
@@ -235,15 +280,27 @@ content:
           - name: period
             label: Year / period
             type: string
+          - name: period_ja
+            label: Year / period (Japanese)
+            type: string
           - name: title
             label: Title
             type: string
             required: true
+          - name: title_ja
+            label: Title (Japanese)
+            type: string
           - name: institution
             label: Institution
             type: string
+          - name: institution_ja
+            label: Institution (Japanese)
+            type: string
           - name: description
             label: Description
+            type: text
+          - name: description_ja
+            label: Description (Japanese)
             type: text
           - name: url
             label: Optional link
@@ -253,13 +310,6 @@ content:
         type: image
         options:
           media: images
-      - name: certificate_pdf
-        label: Certificate (PDF)
-        type: file
-        options:
-          media: documents
-          extensions:
-            - pdf
       - name: portfolio_url
         label: Full teaching portfolio URL
         type: string
