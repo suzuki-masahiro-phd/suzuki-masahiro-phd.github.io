@@ -1,72 +1,106 @@
 {
   "title": "Teaching",
+  "title_ja": "教育",
   "intro": "My enthusiasm for teaching environmental science is closely tied to my passion for contributing to sustainable transitions. Drawing on my experience across academia, public policy and the private sector, I aim to help students develop thinking skills that are valuable in addressing sustainability challenges.",
+  "intro_ja": "環境科学を教えることへの熱意は、持続可能な社会への移行に貢献したいという私自身の思いと深く結びついています。学術研究、公共政策、民間部門での経験を生かし、持続可能性に関する課題に取り組む上で重要な思考力を学生が身につけられるよう努めています。",
   "teaching": [
     {
       "period": "2024–present",
+      "period_ja": "2024年–現在",
       "title": "Energy Transitions (SEE162)",
+      "title_ja": "エネルギー転換（SEE162）",
       "institution": "Chalmers University of Technology",
+      "institution_ja": "シャルマース工科大学",
       "description": "Contributed to course design, delivered lectures, and assessed student presentations and examinations.",
+      "description_ja": "授業設計に携わり、講義を担当するとともに、学生の発表と試験の評価を行いました。",
       "url": "https://www.chalmers.se/en/education/your-studies/find-course-and-programme-syllabi/course-syllabus/SEE162/"
     },
     {
       "period": "2024",
+      "period_ja": "2024年",
       "title": "Air Negotiations Simulation Game (AirSim)",
+      "title_ja": "大気汚染をめぐる国際交渉シミュレーション（AirSim）",
       "institution": "Chalmers University of Technology",
+      "institution_ja": "シャルマース工科大学",
       "description": "Facilitated a simulated international negotiation on transboundary air pollution and guided participating students.",
+      "description_ja": "越境大気汚染に関する模擬国際交渉の進行役を務め、参加学生を指導しました。",
       "url": ""
     }
   ],
   "supervision": [
     {
       "period": "2027 (ongoing)",
+      "period_ja": "2027年（進行中）",
       "title": "Analysis of public spending on low-carbon technologies",
+      "title_ja": "低炭素技術への公的支出に関する分析",
       "institution": "Chalmers University of Technology",
+      "institution_ja": "シャルマース工科大学",
       "description": "Bachelor’s thesis supervision.",
+      "description_ja": "学士論文の指導。",
       "url": ""
     },
     {
       "period": "2025",
+      "period_ja": "2025年",
       "title": "Climate Change & Renewable Energy Targets",
+      "title_ja": "気候変動と再生可能エネルギー目標",
       "institution": "Chalmers University of Technology",
+      "institution_ja": "シャルマース工科大学",
       "description": "Bachelor’s thesis; five-student group project.",
+      "description_ja": "学士論文の指導（学生5名によるグループプロジェクト）。",
       "url": ""
     },
     {
       "period": "2024–2025",
+      "period_ja": "2024–2025年",
       "title": "PhD student mentoring sessions",
+      "title_ja": "博士課程学生向けメンタリングセッション",
       "institution": "Central European University",
+      "institution_ja": "中央ヨーロッパ大学",
       "description": "Invited in two consecutive years to share experiences and practical guidance on interdisciplinary research, research questions, thesis writing, publication and doctoral study.",
+      "description_ja": "2年連続で招待を受け、学際的研究、研究課題の設定、論文執筆、研究成果の公表、博士課程での学びについて経験を共有し、実践的な助言を行いました。",
       "url": ""
     }
   ],
   "qualifications": [
     {
       "period": "June 2023",
+      "period_ja": "2023年6月",
       "title": "Certificate of Teaching in Higher Education",
+      "title_ja": "高等教育における教授法修了証（Certificate of Teaching in Higher Education）",
       "institution": "Central European University, Vienna",
+      "institution_ja": "中央ヨーロッパ大学（ウィーン）",
       "description": "Training in course design, student-centred teaching, assessment, and diversity, equity and inclusion in higher education.",
+      "description_ja": "高等教育における授業設計、学生中心の教育、評価、および多様性・公平性・包摂性に関する研修を修了。",
       "url": ""
     }
   ],
   "philosophy": "Given that students will likely pursue diverse careers after university, I aim to help them enhance three transferable abilities using discussion as a primary mode of teaching.",
+  "philosophy_ja": "大学卒業後、学生は多様なキャリアを歩むことが想定されます。そのため、ディスカッションを中心とした授業を通じて、さまざまな場面で生かせる三つの思考力を育むことを目指しています。",
   "principles": [
     {
       "title": "Critical thinking",
-      "description": "I encourage students to engage with existing knowledge rather than simply absorb it. For example, contrasting scholarly arguments about the growth of renewables and the feasibility of meeting climate targets can help students identify underlying assumptions and critically reflect on their own understanding."
+      "title_ja": "批判的思考",
+      "description": "I encourage students to engage with existing knowledge rather than simply absorb it. For example, contrasting scholarly arguments about the growth of renewables and the feasibility of meeting climate targets can help students identify underlying assumptions and critically reflect on their own understanding.",
+      "description_ja": "既存の知識を単に受け入れるのではなく、主体的に向き合うよう学生に促しています。例えば、再生可能エネルギーの普及や気候目標の達成可能性に関する異なる学術的議論を比較することで、その背後にある前提を見出し、自分自身の理解を批判的に振り返ることができます。"
     },
     {
       "title": "Holistic thinking",
-      "description": "While detailed analyses of specific phenomena are important, I believe it is equally important to consider their relevance to broader societal and environmental challenges. In energy transitions research, this means relating differences in national policies and their outcomes to the magnitude of global sustainability challenges."
+      "title_ja": "俯瞰的思考",
+      "description": "While detailed analyses of specific phenomena are important, I believe it is equally important to consider their relevance to broader societal and environmental challenges. In energy transitions research, this means relating differences in national policies and their outcomes to the magnitude of global sustainability challenges.",
+      "description_ja": "個別の現象を詳細に分析することは重要ですが、それがより広い社会的・環境的課題とどのように関係しているかを考えることも同様に重要だと考えています。エネルギー転換研究においては、各国の政策やその成果の違いを、地球規模の持続可能性に関する課題の大きさと関連づけて考えることを意味します。"
     },
     {
       "title": "Resonant thinking",
-      "description": "Environmental studies draw on diverse academic disciplines and perspectives, ranging from the techno-economic to the socio-technical and political. I encourage students to consider the strengths and limitations of these perspectives, drawing on their own experiences and those of their classmates, and to explore how the perspectives can complement one another."
+      "title_ja": "共鳴的思考（Resonant thinking）",
+      "description": "Environmental studies draw on diverse academic disciplines and perspectives, ranging from the techno-economic to the socio-technical and political. I encourage students to consider the strengths and limitations of these perspectives, drawing on their own experiences and those of their classmates, and to explore how the perspectives can complement one another.",
+      "description_ja": "環境学は、技術・経済的な視点から社会・技術的、政治的な視点まで、多様な学問分野や考え方に基づいています。学生には、自身や他の学生の経験を踏まえ、それぞれの視点の強みと限界を考え、異なる視点がどのように補い合えるかを探究するよう促しています。"
     }
   ],
   "inclusion": "Having pursued my higher education in the United States, Hungary, Greece and Sweden as an international student, I understand both the challenges and opportunities of learning in culturally diverse environments. I strive to be a teacher who is empathetic to the needs of students, humble towards the knowledge and experiences they bring to the classroom, and able to help them develop a community that may benefit their learning beyond my classroom.\n\nI want students to feel comfortable asking questions, sharing their perspectives and making mistakes. I also acknowledge that not everyone is equally comfortable speaking up in class. Alongside verbal discussions, I encourage participation through online discussion and group activities, and aim to provide students with opportunities to share their views in ways that work for them. If students bring particular insights from their backgrounds, I seek their permission before inviting them to share those insights in class.\n\nHaving benefited greatly from a sense of belonging during my own studies, I hope to help students build a support community and friendships that extend beyond the classroom.",
+  "inclusion_ja": "留学生として米国、ハンガリー、ギリシャ、スウェーデンで高等教育を受けた経験から、多様な文化的背景を持つ人々と学ぶ環境には、さまざまな難しさと学びの機会があることを実感しています。学生一人ひとりのニーズに寄り添い、学生が教室に持ち寄る知識や経験に謙虚な姿勢で向き合い、私の授業を越えて学びを支えるコミュニティの形成を後押しできる教員でありたいと考えています。\n\n学生が安心して質問し、自分の見方を共有し、間違えることのできる環境をつくりたいと考えています。また、誰もが同じように授業中に発言しやすいと感じるわけではないことも認識しています。口頭でのディスカッションに加え、オンラインでの意見交換やグループ活動を通じた参加を促し、それぞれが自分に合った方法で意見を共有できる機会を設けるよう努めています。学生が自身の背景に由来する固有の知見を持っている場合には、授業での共有をお願いする前に本人の同意を得るようにしています。\n\n私自身、学生時代に所属感を得られたことが大きな支えとなりました。その経験から、学生が教室の外でも互いを支え合えるコミュニティや友情を築けるよう後押ししたいと考えています。",
   "portfolio_url": "https://masahirosuzuki7.wixsite.com/teaching-portfolio",
   "philosophy_conclusion": "I believe these skills are best acquired by actively engaging with existing knowledge while reflecting on our own understanding and beliefs in the context of global sustainability challenges. I see my role as a teacher as facilitating discussions in which students learn from one another.",
-  "certificate_image": "/media/images/teaching-certificate.png",
-  "certificate_pdf": "/media/docs/teaching-certificate.pdf"
+  "philosophy_conclusion_ja": "これらの思考力は、地球規模の持続可能性に関する課題を念頭に置きながら、既存の知見と主体的に向き合い、自分自身の理解や考え方を振り返ることで養われると考えています。学生が互いに学び合えるようなディスカッションを促すことが、教員としての私の役割だと考えています。",
+  "certificate_image": "/media/images/teaching-certificate.png"
 }
